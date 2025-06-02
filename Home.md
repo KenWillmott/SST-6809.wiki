@@ -40,7 +40,7 @@ U13A
 This NAND gate decodes some important memory control signals and passes them to U8B. As it is the second to last stage before driving memory, the E signal is included. The DIS signal is include so that memory can be disabled for external bus overlays.
 ### U8A
 The other half of U8 further divides the I/O block into two on board, and two external bus decodes.
-U6B/U13B
+### U6B/U13B
 This circuit portion further decodes the address and qualifies the input to the memory paging latch U2 with the timing signal E.
 ### U7
 The DS1210 Non volatile memory controller IC connects the on board 3.0V coin cell, to the SRAM IC power pin, and also safeguards the SRAM accesses by disabling the control input CS on the SRAM, unless it detects that the supply voltage indicates that the system is powered on. Otherwise, the SRAM contents could be corrupted by the random bus states that the CPU circuit assumes when it is undergoing a power application or removal.
